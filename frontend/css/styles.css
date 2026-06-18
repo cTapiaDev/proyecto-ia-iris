@@ -64,3 +64,11 @@ body {
     z-index: 9999;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
+
+.chart-title {
+    font-size: 1.25rem;
+    color: #334155;
+    margin-bottom: 1rem;
+    border-left: 4px solid #3b82f6;
+    padding-left: 0.5rem;
+}

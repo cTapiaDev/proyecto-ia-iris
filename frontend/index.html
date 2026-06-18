@@ -9,7 +9,7 @@
     <body>
         <div class="app-container">
             <header class="main-header">
-                <h1>Análisis de Clustering: Dataset Iris</h1>
+                <h1>Análisis de Clasificación: Dataset Iris</h1>
                 <p>
                     Visualización interactiva generada con D3.js a partir del modelo de Machine
                     Learning.
@@ -17,7 +17,13 @@
             </header>
 
             <main class="chart-wrapper">
-                <div id="d3-chart" class="chart-container"></div>
+                <h2 class="chart-title">Gráfico de Dispersión (Scatter Plot)</h2>
+                <div id="d3-scatter" class="chart-container"></div>
+
+                <h2 class="chart-title" style="margin-top: 3rem">
+                    Coordenadas Paralelas (Parallel Coordinates)
+                </h2>
+                <div id="d3-parallel-coords" class="chart-container"></div>
             </main>
         </div>
 

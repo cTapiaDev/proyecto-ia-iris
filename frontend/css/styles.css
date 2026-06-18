@@ -1,0 +1,66 @@
+:root {
+    --bg-color: #f8fafc;
+    --text-color: #1e293b;
+    --tooltip-bg: rgba(15, 23, 42, 0.9);
+    --card-bg: #ffffff;
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family:
+        system-ui,
+        -apple-system,
+        sans-serif;
+    line-height: 1.5;
+    position: relative;
+}
+
+.app-container {
+    max-width: 60vw;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.main-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.chart-wrapper {
+    width: 100%;
+}
+
+.chart-container {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    padding: 1rem;
+    overflow: visible;
+}
+
+.custom-tooltip {
+    position: absolute;
+    background-color: var(--tooltip-bg);
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.1s ease;
+    z-index: 9999;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
